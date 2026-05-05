@@ -1,0 +1,15 @@
+node_modules
+dist
+.env
+.DS_Store
+
+# chroma (docker volume persists externally; keep local folder ignored anyway)
+chroma
+
+# ingestion caches
+data/cache
+
+# next
+ui/.next
+ui/node_modules
+

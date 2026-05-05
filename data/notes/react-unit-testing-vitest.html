@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>React Unit Testing - Vitest and React Testing Library</title>
+  </head>
+  <body>
+    <h1>React Unit Testing - Vitest and React Testing Library</h1>
+    <pre>
+Codebase for the course before and after is https://github.com/mosh-hamedani/react-testing-starter , https://github.com/mosh-hamedani/react-testing-finish
+
+Use vitest snippets and testing library snippets extensions
+
+React Testing Library => allows us to render our components and test them
+JSDom => helps us emulate the browser environment so that we can run our react components and tests there
+user events => used to mock the user interactions in the UI, useful in testing ui components like buttons, select, links etc
+Mock Service Workers => we often mock the backend apis while testing instead of running it against the real backend so we use it
+FakerJS => provides mock data that we can use to mock the api test
+msw-js/data => we can use this to model the data as per our api with faker js
+
+Always test the behaviour instead of implementation, we should provide all the providers etc while testing and with the help of the msw & mew/data with faker we can test api integrations too by mocking them with fake data, we can test for error states, loading states, successs states etc with libs like react query etc
+
+Testing form => test for rendering case of elements in the DOM, test for validation rules, final form validation, sucess / error toasts, disabled focus states etc
+
+Testing State Management =>
+
+But after checking Theo’s and Prime’s takes All I can say is whatever we learnt in this course that is asserting that we expect the elements to be in the DOM, or they behave in certain way on user interactions etc are bullshit, testing rendering or these parts doesn’t make sense, you should usually test complex things or features or tests should be helpful to drive you while developing, so best one I found is in terms of react it would be better if we follow SOLID principles and break our code into modular pieces and test these pieces in isolation like hooks let’s say and in a way this acts like the integration test kind of thing and I kinda agree with this approach too
+    </pre>
+  </body>
+</html>
+

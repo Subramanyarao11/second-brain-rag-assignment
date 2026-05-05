@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Go notes — slices, pointers, structs, methods</title>
+  </head>
+  <body>
+    <h1>Go notes — slices, pointers, structs, methods</h1>
+    <pre>
+Slices are like references to arrays
+
+A slice does not store any data, it just describes a section of an underlying array.
+Changing the elements of a slice modifies the corresponding elements of its underlying array.
+Other slices that share the same underlying array will see those changes.
+https://golangbot.com/arrays-and-slices/
+
+Aspect	Arrays	Slices
+Size	Fixed at compile time	Dynamic, can grow/shrink
+Declaration	var arr [5]int	var slice []int
+Memory	Value type, stored on stack	Reference type, points to underlying array
+Copying	Copies entire array	Copies slice header (pointer, length, capacity)
+Passing to functions	Passed by value (expensive)	Passed by reference (efficient)
+Modification	Changes don't affect original when passed	Changes affect original data
+Length	len(arr) - fixed	len(slice) - current number of elements
+Capacity	Same as length	cap(slice) - maximum elements without reallocation
+Zero value	Array of zero values	nil
+Append operation	Not supported	append(slice, element)
+Memory efficiency	Less flexible, may waste space	More efficient, grows as needed
+
+package main
+import (
+    "fmt"
+)
+func change(s ...string) {
+    s[0] = "Go"
+    s = append(s, "playground")
+    fmt.Println(s)
+}
+func main() {
+    welcome := []string{"hello", "world"}
+    change(welcome...)
+    fmt.Println(welcome)
+}
+
+Output:
+[Go world playground]
+[Go world]
+
+Key: append() may allocate a new underlying array, so the caller slice doesn’t see the appended element.
+
+Pointers in Go:
+https://golangbot.com/pointers/
+https://github.com/golangbot/pointers/blob/master/pointers.go
+
+Structs in Go:
+Structs Equality: structs are value types and comparable if each field is comparable.
+
+Methods in Go:
+Pointer receivers vs value receivers:
+- pointer receivers: changes visible to caller, avoid copying large structs
+- value receivers: operate on copies, good for small immutable data
+
+https://golangbot.com/methods/#value-receivers-in-methods-vs-value-arguments-in-functions
+https://golangbot.com/methods/#pointer-receivers-in-methods-vs-pointer-arguments-in-functions
+https://go.dev/tour/methods/4
+
+Type assertion with empty interface:
+https://golangbot.com/interfaces-part-1/#type-assertion
+    </pre>
+  </body>
+</html>
+

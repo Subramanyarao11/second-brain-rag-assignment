@@ -1,0 +1,12 @@
+https://medium.com/@bhagyarana80/8-async-await-patterns-that-stopped-my-api-from-freezing-6b9354443bb5
+https://mahmoud-saeed.medium.com/hidden-nestjs-patterns-that-senior-developers-actually-use-19024bdd8b84
+https://javascript.plainenglish.io/production-grade-system-design-in-node-js-2025-20-concepts-every-developer-should-master-027866c600a6
+https://medium.com/@connect.hashblock/10-node-js-worker-patterns-that-handle-load-smoothly-e90adf291877
+https://freedium.cfd/https://medium.com/@theNewGenCoder/10-node-js-hacks-every-developer-should-know-in-2025-%EF%B8%8F-b959bca11a11
+https://blog.stackademic.com/git-rebase-explained-like-youre-new-to-git-263c19fa86ec
+https://medium.com/@istanbul_techie/a-look-at-conflict-free-replicated-data-types-crdt-221a5f629e7e
+https://dev.to/fedekau/crdts-and-distributed-consistency-part-1-building-a-distributed-counter-22d3
+https://dev.to/fedekau/crdts-and-distributed-consistency-part-3-building-a-distributed-counter-5b7k
+https://blog.notmyidea.org/a-comparison-of-javascript-crdts.html
+https://itnext.io/solving-double-booking-at-scale-system-design-patterns-from-top-tech-companies-4c5a3311d8ea
+
