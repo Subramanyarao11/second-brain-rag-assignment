@@ -59,11 +59,15 @@ Graph assembly: `src/agent/graph.ts`
 
 ## Screenshots
 
-- `Screenshot 2026-05-05 at 4.09.55 PM.png`
-- `Screenshot 2026-05-05 at 4.10.04 PM.png`
-- `Screenshot 2026-05-05 at 4.10.13 PM.png`
-- `Screenshot 2026-05-05 at 4.10.28 PM.png`
-- `Screenshot 2026-05-05 at 4.12.09 PM.png`
+![Apple Notes RAG answer (1)](docs/screenshots/01-chat-answer.png)
+
+![Apple Notes RAG answer (2)](docs/screenshots/02-sources-panel.png)
+
+![YouTube transcript RAG answer](docs/screenshots/03-sources-expanded.png)
+
+![Medium/article RAG answer](docs/screenshots/04-more-sources.png)
+
+![PDF RAG answer](docs/screenshots/05-ui-overview.png)
 
 ---
 
